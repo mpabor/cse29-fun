@@ -2,8 +2,12 @@
 [back to index](https://mpabor.github.io/cse29-fun/index)<br><br>
 
 
-## Silverwolf Fanart Secret Santa Commission (23 Dec 2025; Updated 01 Dec 2026)
+## Silverwolf Fanart Secret Santa Commission [Final][For Real][Version 3][Actual] (23 Dec 2025; Updated 01 Dec 2026)
 ![silverwolf](2026_12_01_12q_Kleki.png)
+
+
+## Silverwolf Fanart Secret Santa Commission Ambitious Concept (14 Dec 2025)
+![silverwolf_prototype](2025_12_14_034_Kleki.png)
 
 
 ## Experimenting with the illusion of blinding brightness and nuking the image (28 May 2026)
