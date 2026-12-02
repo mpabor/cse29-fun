@@ -1,4 +1,4 @@
 Page 1
 
-[prev]()
-[next]()
+[prev](https://mpabor.github.io/cse29-fun/page-loop-3.html)
+[next](https://mpabor.github.io/cse29-fun/page-loop-2.html)
