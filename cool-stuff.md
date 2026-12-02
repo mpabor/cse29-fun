@@ -14,4 +14,4 @@ my PB 40L sprint in tetris i achieved a few hours before the 3rd exam lol: <br>
 
 
 (just in case a .gif is not considered an image for some reason:)<br>
-![more evidence](10 Dec 2026 - Jstris 40L PB.png)
+![more evidence](10-Dec-2026-Jstris-40L-PB.png)
