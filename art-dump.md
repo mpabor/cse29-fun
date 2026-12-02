@@ -2,17 +2,21 @@
 [back to index](https://mpabor.github.io/cse29-fun/index)<br><br>
 
 
-## Experimenting with nuking the image
+## Silverwolf Fanart Secret Santa Commission (23 Dec 2025; Recolored 1 Dec 2026)
+![silverwolf](2026_12_01_12q_Kleki.png)
+
+
+## Experimenting with nuking the image (28 May 2026)
 ![nuke](2026_05_28_131_Kleki.png)
 
 
-## When you know that \<insert sus thing\> but you just cant prove it...
+## When you know that \<insert sus thing\> but you just cant prove it... (10 Dec 2025)
 ![sus](2025_12_10_042_Kleki.png)
 
 
-## SUICHAN WAAAAAA ☄️☄️☄️
+## SUICHAN WAAAAAA ☄️☄️☄️(07 Dec 2025)
 ![kyou mou kawaii](2025_12_07_0sj_Kleki(1).png)
 
 
-## unfinished alyosha fanart (prolly will never finish '^')
+## unfinished alyosha fanart (prolly will never finish '^') (14 Sept 2026)
 ![alyosha](2026_09_14_0js_Kleki.png)
