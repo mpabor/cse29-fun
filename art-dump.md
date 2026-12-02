@@ -6,7 +6,7 @@
 ![silverwolf](2026_12_01_12q_Kleki.png)
 
 
-## Experimenting with nuking the image (28 May 2026)
+## Experimenting with bright colors and nuking the image (28 May 2026)
 ![nuke](2026_05_28_131_Kleki.png)
 
 
