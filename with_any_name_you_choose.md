@@ -1,7 +1,8 @@
 _Can_ **you**
 # use
 ## this
-[idea](https://ucsd-cse29.github.io/fa26-clone/week10/index.html) > to see that file?
+[idea](https://ucsd-cse29.github.io/fa26-clone/week10/index.html) 
+> to see that file?
 - One
 - Two
 - Three
