@@ -14,7 +14,7 @@
 ![nuke](2026_05_28_131_Kleki.png)
 
 
-## When you know \<insert sus thing\> but you just cant prove it... (10 Dec 2025)
+## When you know \<someone/something\> is \<insert sus thing\> but you just cant prove it... (10 Dec 2025)
 ![sus](2025_12_10_042_Kleki.png)
 
 
