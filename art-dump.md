@@ -1,6 +1,8 @@
 # some cool art i made that i wanna share <br>
 [back to index](https://mpabor.github.io/cse29-fun/index)<br><br>
 
+(interesting lore: i drew all of these using a mouse only...😭)
+
 
 ## Silverwolf Fanart Secret Santa Commission [Final][For Real][Version 3][Actual] (23 Dec 2025; Updated 02 Dec 2026)
 ![silverwolf](2026_12_02_000_Kleki.png)
