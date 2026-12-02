@@ -2,7 +2,7 @@
 [back to index](https://mpabor.github.io/cse29-fun/index)<br><br>
 
 
-## Silverwolf Fanart Secret Santa Commission (23 Dec 2025; Recolored 1 Dec 2026)
+## Silverwolf Fanart Secret Santa Commission (23 Dec 2025; Updated 1 Dec 2026)
 ![silverwolf](2026_12_01_12q_Kleki.png)
 
 
