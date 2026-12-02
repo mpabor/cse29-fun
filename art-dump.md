@@ -6,7 +6,7 @@
 ![silverwolf](2026_12_01_12q_Kleki.png)
 
 
-## Silverwolf Fanart Secret Santa Commission Ambitious Concept (14 Dec 2025)
+## Silverwolf Fanart Secret Santa Commission [Ambitious Draft] (14 Dec 2025)
 ![silverwolf_prototype](2025_12_14_034_Kleki.png)
 
 
